@@ -14,8 +14,10 @@ Then in the constructor set the MainPage.
 ```csharp
 public class App : AtlasApplication
 {
-    var myPage = Nav.Get<MyPageViewModel>().AsNavigationPage().Info();
-    NavigationService.SetMainPage(myPage);
+    public App() {
+        var myPage = Nav.Get<MyPageViewModel>().AsNavigationPage().Info();
+        NavigationService.SetMainPage(myPage);
+    }
 }
 ```
 
