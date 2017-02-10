@@ -2,7 +2,7 @@
 
 First, in the App class, we set the MainPage to a MasterDetailPage.
 
-```csharp
+```xaml
 public App()
 {
     NavigationService.SetMainPage(Nav.Get<MyMasterDetailPage>().Info());
