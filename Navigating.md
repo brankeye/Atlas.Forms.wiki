@@ -21,7 +21,7 @@ public class App : AtlasApplication
 }
 ```
 
-Now inherit from ```INavigationServiceProvider``` to gain access to a NavigationService instance that is unique to your ```MyPageViewModel``` class (in View or ViewModel).
+Now inherit from ```INavigationServiceProvider``` (in View or ViewModel) to gain access to a NavigationService instance that is unique to your ```MyPageViewModel``` class.
 
 ```csharp
 public class MyPageViewModel : INavigationServiceProvider
