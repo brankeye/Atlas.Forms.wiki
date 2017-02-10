@@ -14,7 +14,8 @@ The MyMasterDetailPage code-behind will look like this.
 ```csharp
 public partial class MyMasterDetailPage : MasterDetailPage
 {
-    public MyMasterDetailPageViewModel ViewModel => _vm ?? (_vm = CurrentPage.BindingContext as MyMasterDetailPageViewModel);
+    public MyMasterDetailPageViewModel ViewModel => _vm ??
+        (_vm = CurrentPage.BindingContext as MyMasterDetailPageViewModel);
     private MyMasterDetailPageViewModel _vm;
 
     public MainMasterDetailPage()
