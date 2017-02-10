@@ -1,5 +1,3 @@
-# Navigation Service API
-
 ```csharp
 public interface INavigationService
 {
