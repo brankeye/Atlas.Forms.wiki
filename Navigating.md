@@ -1,4 +1,4 @@
-In your App class, you'll need to register the ```NavigationPage``` class, the page you'll be navigating from, and the page you'll be navigating to.
+In your App class, you'll need to register the ```NavigationPage```, the page you'll be navigating from, and the page you'll be navigating to.
 
 ```csharp
 protected override void RegisterPagesForNavigation(IPageNavigationRegistry registry)
