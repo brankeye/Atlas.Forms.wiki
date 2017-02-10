@@ -1,3 +1,4 @@
+```csharp
 public interface IMessagingService
 {
     void Subscribe(string message, Action callback);
@@ -16,3 +17,4 @@ public interface IMessagingService
 
     void Unsubscribe<TArgs>(string message);
 }
+```
