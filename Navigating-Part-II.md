@@ -19,7 +19,7 @@ The MyMasterDetailPage will be setup as follows.
         <ListView x:Name="ListView">
           <ListView.ItemTemplate>
             <DataTemplate>
-              <TextCell Text="{Binding Title}" Detail={Binding Subtitle}" />
+              <TextCell Text="{Binding Title}" Detail="{Binding Subtitle}" />
             </DataTemplate>
           </ListView.ItemTemplate>
         </ListView>
