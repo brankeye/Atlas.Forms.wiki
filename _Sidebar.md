@@ -4,4 +4,4 @@
 
 ### [Navigating](https://github.com/brankeye/Atlas.Forms/wiki/Navigating)
 
-### [Automatic Page Caching](https://github.com/brankeye/Atlas.Forms/wiki/Automatic-Page-Caching)
+### [Auto-Caching](https://github.com/brankeye/Atlas.Forms/wiki/Auto-Caching)
