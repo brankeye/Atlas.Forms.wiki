@@ -21,7 +21,7 @@ public class App : AtlasApplication
 }
 ```
 
-Now inherit from ```INavigationServiceProvider``` (in View or ViewModel) to gain access to a NavigationService instance that is unique to your ```MyPageViewModel``` class.
+Now inherit from ```INavigationServiceProvider``` (in View or ViewModel) to gain access to a ```NavigationService``` instance that is unique to your ```MyPageViewModel``` class.
 
 ```csharp
 public class MyPageViewModel : INavigationServiceProvider
@@ -35,7 +35,7 @@ public class MyPageViewModel : INavigationServiceProvider
 }
 ```
 
-Then it is up to you to trigger the GoForward function however you'd like. Once you've landed on the next page, you'll need a way to go back. Wire up the NextPageViewModel in the same way.
+Then it is up to you to trigger the ```GoForward``` function however you'd like. Once you've landed on the next page, you'll need a way to go back. Wire up the ```NextPageViewModel``` in the same way.
 
 ```csharp
 public class NextPageViewModel : INavigationServiceProvider
