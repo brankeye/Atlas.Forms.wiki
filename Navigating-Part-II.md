@@ -29,7 +29,7 @@ The MyMasterDetailPage will be setup as follows.
 </MasterDetailPage>
 ```
 
-We'll need a model for the ListView datatemplate to bind to.
+We'll need a model for the ListView DataTemplate to use.
 
 ```csharp
 public class MasterPageItem
@@ -50,8 +50,6 @@ public partial class MyMasterDetailPage : MasterDetailPage
     private MyMasterDetailPageViewModel ViewModel => _vm ??
         (_vm = BindingContext as MyMasterDetailPageViewModel);
     private MyMasterDetailPageViewModel _vm;
-
-    public IMasterDetailPageManager PageManager { get; set; }
 
     public MainMasterDetailPage()
     {
@@ -77,9 +75,30 @@ public partial class MyMasterDetailPage : MasterDetailPage
 
     private void ListView_OnItemSelected(object sender, SelectedItemChangedEventArgs selectedItemChangedEventArgs)
     {
-        var selectedItem = (MasterPageItem)selectedItemChangedEventArgs.SelectedItem;
-        ViewModel.PresentPage(selectedItem.PageInfo);
+        var masterPageItem = (MasterPageItem) selectedItemChangedEventArgs.SelectedItem;
+        ViewModel.PresentPage(masterPageItem.NavigationInfo);
         IsPresented = false;
     }
 }
+```
+
+Next, we'll wire up the viewmodel to set the first Detail page, and implement the ```PresentPage``` method to allow us to switch Detail pages.
+
 ```csharp
+public class MainMasterDetailPage 
+    : IMasterDetailPageProvider, 
+      IInitializeAware
+{
+    public IMasterDetailPageManager PageManager { get; set; }
+
+    public void Initialize(IParametersService parameters)
+    {
+        PageManager.PresentPage(Nav.Get("MyProfilePage").AsNavigationPage().Info());
+    }
+
+    public void PresentPage(NavigationInfo navigationInfo)
+    {
+        PageManager.PresentPage(navigationInfo);
+    }
+}
+```
