@@ -6,4 +6,6 @@
 
 ### [Navigating Part II](https://github.com/brankeye/Atlas.Forms/wiki/Navigating-Part-II)
 
+### [Navigating in a TabbedPage/CarouselPage](https://github.com/brankeye/Atlas.Forms/wiki/Navigating-Part-II)
+
 ### [Auto-Caching](https://github.com/brankeye/Atlas.Forms/wiki/Auto-Caching)
