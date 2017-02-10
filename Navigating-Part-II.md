@@ -9,6 +9,26 @@ public App()
 }
 ```
 
+The MyMasterDetailPage will be setup as follows.
+
+```csharp
+<MasterDetailPage>
+  <MasterDetailPage.Master>
+    <ContentPage Title="Required">
+      <StackLayout>
+        <ListView x:Name="ListView" VerticalOptions="FillAndExpand" SeparatorVisibility="None">
+          <ListView.ItemTemplate>
+            <DataTemplate>
+              <TextCell Text="{Binding Title}" />
+            </DataTemplate>
+          </ListView.ItemTemplate>
+        </ListView>
+      </StackLayout>
+    </ContentPage>
+  </MasterDetailPage.Master>
+</MasterDetailPage>
+```
+
 The MyMasterDetailPage code-behind will look like this.
 
 ```csharp
