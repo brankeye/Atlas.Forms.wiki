@@ -2,7 +2,7 @@
 
 First, in the App class, we set the MainPage to a MasterDetailPage.
 
-```XAML
+```csharp
 public App()
 {
     NavigationService.SetMainPage(Nav.Get<MyMasterDetailPage>().Info());
@@ -11,7 +11,7 @@ public App()
 
 The MyMasterDetailPage will be setup as follows.
 
-```csharp
+```XAML
 <MasterDetailPage>
   <MasterDetailPage.Master>
     <ContentPage Title="Required">
