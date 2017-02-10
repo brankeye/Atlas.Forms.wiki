@@ -85,10 +85,11 @@ public partial class MyMasterDetailPage : MasterDetailPage
 Next, we'll wire up the viewmodel to set the first Detail page, and implement the ```PresentPage``` method to allow us to switch Detail pages.
 
 ```csharp
-public class MainMasterDetailPage 
+public class MainMasterDetailPageViewModel 
     : IMasterDetailPageProvider, 
       IInitializeAware
 {
+    // The IMasterDetailPageProvider is required to inject the manager
     public IMasterDetailPageManager PageManager { get; set; }
 
     public void Initialize(IParametersService parameters)
