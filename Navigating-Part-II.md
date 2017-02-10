@@ -9,7 +9,7 @@ public App()
 }
 ```
 
-The MyMasterDetailPage will be setup as follows.
+Then the MyMasterDetailPage is as follows.
 
 ```XAML
 <MasterDetailPage>
@@ -29,7 +29,7 @@ The MyMasterDetailPage will be setup as follows.
 </MasterDetailPage>
 ```
 
-We'll need a model for the ListView DataTemplate to use.
+We'll need a model for the ListView DataTemplate to bind to.
 
 ```csharp
 public class MasterPageItem
@@ -102,3 +102,5 @@ public class MainMasterDetailPage
     }
 }
 ```
+
+There is some room for improvement here, such as moving the MasterPageItem list into the viewmodel to avoid duplicating NavigationInfo, but consider this a quick demonstration of how to setup a MasterDetailPage.
