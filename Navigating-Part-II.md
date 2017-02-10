@@ -16,10 +16,10 @@ The MyMasterDetailPage will be setup as follows.
   <MasterDetailPage.Master>
     <ContentPage Title="Required">
       <StackLayout>
-        <ListView x:Name="ListView" VerticalOptions="FillAndExpand" SeparatorVisibility="None">
+        <ListView x:Name="ListView">
           <ListView.ItemTemplate>
             <DataTemplate>
-              <TextCell Text="{Binding Title}" />
+              <TextCell Text="{Binding Title}" Detail={Binding Subtitle}" />
             </DataTemplate>
           </ListView.ItemTemplate>
         </ListView>
@@ -27,6 +27,19 @@ The MyMasterDetailPage will be setup as follows.
     </ContentPage>
   </MasterDetailPage.Master>
 </MasterDetailPage>
+```
+
+We'll need a model for the ListView datatemplate to bind to.
+
+```csharp
+public class MasterPageItem
+{
+    public string Title { get; set; }
+
+    public string Subtitle { get; set; }
+
+    public NavigationInfo NavigationInfo { get; set; }
+}
 ```
 
 The MyMasterDetailPage code-behind will look like this.
@@ -49,23 +62,23 @@ public partial class MyMasterDetailPage : MasterDetailPage
         {
             new MasterPageItem
             {
-                Title = "MyContentPage",
-                PageInfo = Nav.Get("MyContentPage").AsNavigationPage().Info()
+                Title = "My profile",
+                NavigationInfo = Nav.Get("MyProfilePage").AsNavigationPage().Info()
             },
             new MasterPageItem
             {
-                Title = "MyTabbedPage",
-                PageInfo = Nav.Get("MyTabbedPage").Info()
+                Title = "My friends",
+                NavigationInfo = Nav.Get("MyFriendsPage").Info()
             }
         };
-        listView.ItemsSource = masterPageItems;
-        listView.ItemSelected += ListView_OnItemSelected;
+        ListView.ItemsSource = masterPageItems;
+        ListView.ItemSelected += ListView_OnItemSelected;
     }
 
     private void ListView_OnItemSelected(object sender, SelectedItemChangedEventArgs selectedItemChangedEventArgs)
     {
         var selectedItem = (MasterPageItem)selectedItemChangedEventArgs.SelectedItem;
-        (BindingContext as ViewModels.Pages.MainMasterDetailPage)?.PresentPage(selectedItem.PageInfo);
+        ViewModel.PresentPage(selectedItem.PageInfo);
         IsPresented = false;
     }
 }
