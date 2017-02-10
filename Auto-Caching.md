@@ -4,15 +4,15 @@ Before you begin making page-cache rules, you'll need to understand the underlyi
 
 There are two triggers that control when pages are automatically cached.
 
-	Appears - When page X appears, cache page Y.
-	IsCreated - When page X is created, cache page Y.
+* Appears - When page X appears, cache page Y.
+* IsCreated - When page X is created, cache page Y.
 
 There are four options for how page lifetime is handled if automatically cached.
 
-	Default - Removed from cache after first retrieval (means same instance is never used twice).
-	KeepAlive - Removed from cache when navigating forward or backward.
-	LifetimeInstance - Removes page X when page Y is popped off the Navigation stack.
-	SingleInstance - Never removed from cache. Yours to manage.
+* Default - Removed from cache after first retrieval (means same instance is never used twice).
+* KeepAlive - Removed from cache when navigating forward or backward.
+* LifetimeInstance - Removes page X when page Y is popped off the Navigation stack.
+* SingleInstance - Never removed from cache. Yours to manage.
 
 That's all. Now for making the rules.
 
