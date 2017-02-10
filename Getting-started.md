@@ -13,6 +13,7 @@ protected override void RegisterPagesForNavigation(IPageNavigationRegistry regis
 {
     registry.RegisterPage<NavigationPage>(); // Key used will be "NavigationPage"
     registry.RegisterPage<DashboardPage, DashboardPageViewModel>(); // Key used will be "DashboardPageViewModel"
+    // registry.RegisterPage<CustomNavigationPage>("NavigationPage"); // If using a custom NavigationPage
 }
 ```
 
