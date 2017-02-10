@@ -9,7 +9,7 @@ protected override void RegisterPagesForNavigation(IPageNavigationRegistry regis
 }
 ```
 
-Then in the constructor set the MainPage:
+Then in the constructor set the MainPage.
 
 ```csharp
 public class App : AtlasApplication
