@@ -89,7 +89,7 @@ public class MainMasterDetailPageViewModel
     : IMasterDetailPageProvider, 
       IInitializeAware
 {
-    // The IMasterDetailPageProvider is required to inject the manager
+    // The IMasterDetailPageProvider interface is required to inject the manager
     public IMasterDetailPageManager PageManager { get; set; }
 
     public void Initialize(IParametersService parameters)
