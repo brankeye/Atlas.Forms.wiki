@@ -21,18 +21,29 @@ public class App : AtlasApplication
 }
 ```
 
-Now inherit from ```INavigationServiceProvider``` to gain access to a NavigationService instance that is unique to your ```MyPageViewModel``` class.
+Now inherit from ```INavigationServiceProvider``` to gain access to a NavigationService instance that is unique to your ```MyPageViewModel``` class (in View or ViewModel).
 
 ```csharp
 public class MyPageViewModel : INavigationServiceProvider
 {
     public INavigationService NavigationService { get; set; }
 
-    public async Task Navigate() {
+    public async Task GoForward() {
         var nextPage = Nav.Get<NextPageViewModel>().Info();
         await NavigationService.PushAsync(nextPage); // with optional parameters
     }
 }
 ```
 
-Then it is up to you to trigger the Navigate function however you'd like.
+Then it is up to you to trigger the GoForward function however you'd like. Once you've landed on the next page, you'll need a way to go back. Wire up the NextPageViewModel in the same way.
+
+```csharp
+public class NextPageViewModel : INavigationServiceProvider
+{
+    public INavigationService NavigationService { get; set; }
+
+    public async Task GoBack() {
+        await NavigationService.PopAsync(); // also with optional parameters
+    }
+}
+```
