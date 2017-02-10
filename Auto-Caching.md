@@ -1,3 +1,5 @@
+### Auto-cache rules
+
 Before you begin making page-cache rules, you'll need to understand the underlying behavior behind them.
 
 There are two triggers that control when pages are automatically cached.
@@ -14,6 +16,8 @@ There are four options for how page lifetime is handled if automatically cached.
 
 That's all. Now for making the rules.
 
+### Register page types
+
 Let's assume we have a MasterDetailPage as our MainPage, and we want to cache the Detail pages upon creation. This way, for each Detail page only one instance will be created and used throughout the lifetime of the app.
 
 In your App class, we'll override ```RegisterPagesForNavigation``` and register our pages.
@@ -27,6 +31,8 @@ protected override void RegisterPagesForNavigation(IPageNavigationRegistry regis
     registry.RegisterPage<SettingsPage>();
 }
 ```
+
+### Register auto-cache rules
 
 In your App class override the ```RegisterPagesForCaching``` function.
 
