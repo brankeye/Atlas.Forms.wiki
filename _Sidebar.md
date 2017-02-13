@@ -11,3 +11,5 @@
 ### [Auto-caching](https://github.com/brankeye/Atlas.Forms/wiki/Auto-Caching)
 
 ### [Using the MessagingService](https://github.com/brankeye/Atlas.Forms/wiki/Using-the-MessagingService)
+
+### [Using the ParametersService](https://github.com/brankeye/Atlas.Forms/wiki/Using-the-ParametersService)
