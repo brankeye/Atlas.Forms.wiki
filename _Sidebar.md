@@ -13,3 +13,5 @@
 ### [Using the MessagingService](https://github.com/brankeye/Atlas.Forms/wiki/Using-the-MessagingService)
 
 ### [Using the ParametersService](https://github.com/brankeye/Atlas.Forms/wiki/Using-the-ParametersService)
+
+### [Using the PageDialogService](https://github.com/brankeye/Atlas.Forms/wiki/Using-the-PageDialogService)
