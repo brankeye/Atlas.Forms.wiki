@@ -1,4 +1,5 @@
 ### Auto-cache rules
+Important: When navigating, a cached instance of the page will be used automatically if it exists in the page cache. If no page exists in the cache, a new one will be created. This is handled automatically for you. To bypass this, request a page "AsNewInstance" when navigating using the "Nav" helper.
 
 Before you begin making page-cache rules, you'll need to understand the underlying behavior behind them.
 
