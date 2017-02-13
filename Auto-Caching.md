@@ -48,7 +48,7 @@ protected override void RegisterPagesForNavigation(IPageNavigationRegistry regis
 
 That's all. In most cases it will not be necessary to automatically cache a page, such as with the example SettingsPage. If a page is not accessed frequently don't bother making a cache rule for it.
 
-## Some more examples
+### Some more examples
 
 ```csharp
 protected override void RegisterPagesForNavigation(IPageNavigationRegistry registry) 
