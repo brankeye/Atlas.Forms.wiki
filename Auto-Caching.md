@@ -39,9 +39,30 @@ In your App class override the ```RegisterPagesForCaching``` function.
 ```csharp
 protected override void RegisterPagesForNavigation(IPageNavigationRegistry registry) 
 {
+    // when the page is created, it will be saved to the cache, and removed only when the "MyMasterDetailPage" instance is
+    // navigated away from (i.e., popped from stack, MainPage changed).
     registry.WhenPage("ProfilePage").IsCreated().CachePage().AsLifetimeInstance("MyMasterDetailPage");
     registry.WhenPage("FriendsPage").IsCreated().CachePage().AsLifetimeInstance("MyMasterDetailPage");
 }
 ```
 
 That's all. In most cases it will not be necessary to automatically cache a page, such as with the example SettingsPage. If a page is not accessed frequently don't bother making a cache rule for it.
+
+## Some more examples
+
+```csharp
+protected override void RegisterPagesForNavigation(IPageNavigationRegistry registry) 
+{
+    // When the profile page appears, save it to the cache as default instance.
+    // It will be removed from the cache after first access.
+    registry.WhenPage("ProfilePage").Appears().CachePage();
+
+    // When the profile page appears, save it to the cache.
+    // It will only be removed when we navigate forward or back.
+    registry.WhenPage("ProfilePage").Appears().CachePage().AsKeepAlive();
+
+    // When the friends page is created, save it to the cache.
+    // Never removed from cache.
+    registry.WhenPage("FriendsPage").IsCreated().CachePage().AsSingleInstance();
+}
+```
