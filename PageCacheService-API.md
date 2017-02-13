@@ -9,9 +9,9 @@ public interface IPageCacheService
 
     Page TryGetCachedPage(NavigationInfo pageInfo, IParametersService parameters = null);
 
-    bool TryAddPage(NavigationInfo pageInfo);
+    bool TryAddPage(NavigationInfo pageInfo, TargetPageInfo targetPageInfo);
 
-    bool TryAddExistingPage(NavigationInfo pageInfo, Page page);
+    bool TryAddExistingPage(NavigationInfo pageInfo, Page page, TargetPageInfo targetPageInfo);
 
     bool RemovePage(NavigationInfo pageInfo);
 }
