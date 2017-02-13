@@ -30,3 +30,9 @@ Be sure to unsubscribe from messages after you are done with them.
 MessagingService.Current.Unsubscribe("RefreshData");
 MessagingService.Current.Unsubscribe<IDictionary>("RefreshData"); // works for Subscribe/SubscribeAsync
 ```
+
+### Replacing the MessagingService
+Replace the MessagingService instance returned by ```MessagingService.Current``` by using the ```MessagingService.SetCurrent``` method.
+```csharp
+MessagingService.SetCurrent(() => new CustomMessagingService());
+```
