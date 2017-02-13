@@ -10,6 +10,8 @@
 
 ### [Auto-caching](https://github.com/brankeye/Atlas.Forms/wiki/Auto-Caching)
 
+### [Saving navigation stacks](https://github.com/brankeye/Atlas.Forms/wiki/Saving-navigation-stacks)
+
 ### [Using the MessagingService](https://github.com/brankeye/Atlas.Forms/wiki/Using-the-MessagingService)
 
 ### [Using the ParametersService](https://github.com/brankeye/Atlas.Forms/wiki/Using-the-ParametersService)
