@@ -32,7 +32,4 @@ MessagingService.Current.Unsubscribe<IDictionary>("RefreshData"); // works for S
 ```
 
 ### Replacing the MessagingService
-Replace the MessagingService instance returned by ```MessagingService.Current``` by using the ```MessagingService.SetCurrent``` method.
-```csharp
-MessagingService.SetCurrent(() => new CustomMessagingService());
-```
+Replace the MessagingService instance returned by ```MessagingService.Current``` by overriding the ```CreateMessagingService``` method in the AtlasApplication class.
