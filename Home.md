@@ -7,7 +7,7 @@ NOTE: Atlas is still in beta.
 Atlas.Forms is available for [download on Nuget](https://www.nuget.org/packages/Atlas.Forms/).
 To install Atlas.Forms, run the following command in the Package Manager Console:
 
-    Install-Package Atlas.Forms -Pre
+    Install-Package Atlas.Forms
 
 ## Service APIs
 * [NavigationService API](https://github.com/brankeye/Atlas.Forms/wiki/NavigationService-API)
